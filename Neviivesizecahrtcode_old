@@ -1,0 +1,304 @@
+<!-- Neviive Size Guide - Mobile Fixed -->
+<style>
+.neviive-size-guide * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.neviive-size-guide {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.neviive-size-guide .size-guide-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #000;
+}
+
+.neviive-size-guide .header {
+    margin-bottom: 30px;
+}
+
+.neviive-size-guide .header h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.neviive-size-guide .section {
+    margin-bottom: 40px;
+}
+
+.neviive-size-guide .section-title {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFB6C1;
+}
+
+.neviive-size-guide .section-title .icon {
+    font-size: 1.2em;
+}
+
+.neviive-size-guide .philosophy-text {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #FFB6C1;
+}
+
+.neviive-size-guide .best-fit-note {
+    background-color: #2d1a1f;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    border: 1px solid #FFB6C1;
+}
+
+.neviive-size-guide .best-fit-note .checkmark {
+    color: #FFB6C1;
+    font-size: 1.2em;
+    flex-shrink: 0;
+}
+
+.neviive-size-guide .best-fit-note strong {
+    color: #FFB6C1;
+}
+
+.neviive-size-guide .unit-selector {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.neviive-size-guide .unit-selector label {
+    color: #FFB6C1;
+    font-weight: 600;
+    font-size: 1em;
+}
+
+.neviive-size-guide .unit-selector select {
+    background-color: #1a1a1a;
+    color: #fff;
+    border: 2px solid #FFB6C1;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 1em;
+    cursor: pointer;
+    outline: none;
+}
+
+.neviive-size-guide .size-table {
+    display: none;
+}
+
+.neviive-size-guide .size-table.active {
+    display: block;
+}
+
+.neviive-size-guide .table-container {
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    padding: 15px;
+    width: 100%;
+}
+
+.neviive-size-guide table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.neviive-size-guide th {
+    background-color: #2a2a2a;
+    padding: 12px 6px;
+    text-align: center;
+    font-weight: 600;
+    border-bottom: 2px solid #FFB6C1;
+    color: #FFB6C1;
+    font-size: 0.85em;
+}
+
+.neviive-size-guide td {
+    padding: 10px 6px;
+    border-bottom: 1px solid #333;
+    color: #000;
+    font-size: 0.85em;
+    text-align: center;
+}
+
+.neviive-size-guide tr {
+    background-color: #fff;
+}
+
+.neviive-size-guide .best-fit-row {
+    background-color: #FFD4E5 !important;
+}
+
+.neviive-size-guide .measurement-guide {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.neviive-size-guide .measurement-item {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 3px solid #FFB6C1;
+}
+
+.neviive-size-guide .measurement-item h4 {
+    color: #FFB6C1;
+    margin-bottom: 8px;
+    font-size: 1.1em;
+}
+
+.neviive-size-guide .tip-box {
+    background-color: #2d1a1f;
+    border-left: 4px solid #FFB6C1;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+.neviive-size-guide .disclaimer {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #FFB6C1;
+}
+
+/* MOBILE - ABSOLUTE FIT */
+@media screen and (max-width: 768px) {
+    .neviive-size-guide {
+        padding: 5px !important;
+    }
+    
+    .neviive-size-guide .header h1 {
+        font-size: 1.2em !important;
+    }
+    
+    .neviive-size-guide .section {
+        margin-bottom: 10px !important;
+    }
+    
+    .neviive-size-guide .section-title {
+        font-size: 0.95em !important;
+        margin-bottom: 6px !important;
+    }
+    
+    .neviive-size-guide .table-container {
+        padding: 3px !important;
+        overflow-x: visible !important;
+    }
+    
+    /* HIDE UK COLUMN */
+    .neviive-size-guide th:nth-child(2),
+    .neviive-size-guide td:nth-child(2) {
+        display: none !important;
+    }
+    
+    .neviive-size-guide table {
+        font-size: 10px !important;
+        min-width: auto !important;
+    }
+    
+    .neviive-size-guide th {
+        padding: 4px 2px !important;
+        font-size: 10px !important;
+        line-height: 1.1 !important;
+    }
+    
+    .neviive-size-guide td {
+        padding: 4px 2px !important;
+        font-size: 9px !important;
+        line-height: 1.1 !important;
+    }
+    
+    /* 4 EQUAL COLUMNS */
+    .neviive-size-guide th:nth-child(1),
+    .neviive-size-guide td:nth-child(1) {
+        width: 25% !important;
+    }
+    
+    .neviive-size-guide th:nth-child(3),
+    .neviive-size-guide td:nth-child(3) {
+        width: 25% !important;
+    }
+    
+    .neviive-size-guide th:nth-child(4),
+    .neviive-size-guide td:nth-child(4) {
+        width: 25% !important;
+    }
+    
+    .neviive-size-guide th:nth-child(5),
+    .neviive-size-guide td:nth-child(5) {
+        width: 25% !important;
+    }
+    
+    .neviive-size-guide .unit-selector {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 5px !important;
+    }
+    
+    .neviive-size-guide .unit-selector select {
+        width: 100% !important;
+        padding: 6px !important;
+        font-size: 0.85em !important;
+    }
+    
+    .neviive-size-guide .best-fit-note,
+    .neviive-size-guide .philosophy-text,
+    .neviive-size-guide .disclaimer {
+        padding: 8px !important;
+        font-size: 0.75em !important;
+    }
+    
+    .neviive-size-guide .measurement-item {
+        padding: 10px !important;
+    }
+    
+    .neviive-size-guide .tip-box {
+        padding: 10px !important;
+        font-size: 0.8em !important;
+    }
+}
+</style>
+<div class="neviive-size-guide">
+<div class="size-guide-container">
+<div class="header">
+<h1>🍃 NEVIIVE SIZE GUIDE</h1>
+</div>
+<div class="section">
+<h2 class="section-title"><span class="icon">✨</span> Neviive Fit Philosophy</h2>
+<div class="philosophy-text">
+<p>At Neviive, we celebrate every curve, contour, and in-between moment. Our pieces are designed with stretch, structure, and comfort in mind.</p>
+</div>
+</div>
+<div class="section">
+<h2 class="section-title"><span class="icon">📏</span> Size Chart</h2>
+<div class="best-fit-note"><span class="checkmark">✅</span>
+<div><strong>Best Fit Range</strong> sizes are designed with more stretch or flexibility, making them ideal for customers who fall between sizes.</div>
+</div>
+<div class="unit-selector"><label for="neviive-unit-toggle">Measurement Unit:</label><select id="neviive-unit-toggle">
+<option value="inches">Inches (in)</option>
+<option value="cm">Centimeters (cm)</option>
+</select></div>
+<div id="neviive-inches-table" class="size-table active"></div>
+</div>
+</div>
+</div>
