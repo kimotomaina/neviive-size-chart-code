@@ -1,0 +1,164 @@
+<!-- NEVIIVE SIZE GUIDE – COMPLETE WORKING CODE -->
+
+<style>
+.neviive-size-guide * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.neviive-size-guide {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #000;
+  color: #fff;
+  padding: 20px;
+}
+
+.neviive-size-guide .section {
+  margin-bottom: 25px;
+}
+
+.neviive-size-guide h1 {
+  font-size: 1.6em;
+  margin-bottom: 10px;
+}
+
+.neviive-size-guide .section-title {
+  font-size: 1.1em;
+  color: #FFB6C1;
+  margin-bottom: 10px;
+}
+
+.neviive-size-guide .unit-selector {
+  margin-bottom: 15px;
+}
+
+.neviive-size-guide select {
+  width: 100%;
+  padding: 10px;
+  background: #1a1a1a;
+  color: #fff;
+  border: 2px solid #FFB6C1;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.neviive-size-guide .size-table {
+  display: none;
+}
+
+.neviive-size-guide .size-table.active {
+  display: block;
+}
+
+.neviive-size-guide table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  color: #000;
+}
+
+.neviive-size-guide th,
+.neviive-size-guide td {
+  padding: 8px;
+  text-align: center;
+  border: 1px solid #ddd;
+  font-size: 0.85em;
+}
+
+.neviive-size-guide th {
+  background: #FFD4E5;
+  color: #000;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .neviive-size-guide {
+    padding: 10px;
+  }
+
+  .neviive-size-guide h1 {
+    font-size: 1.2em;
+  }
+
+  .neviive-size-guide th,
+  .neviive-size-guide td {
+    font-size: 0.75em;
+    padding: 6px;
+  }
+}
+</style>
+
+<div class="neviive-size-guide">
+  <div class="section">
+    <h1>🍃 NEVIIVE SIZE GUIDE</h1>
+  </div>
+
+  <div class="section">
+    <h2 class="section-title">📏 Size Chart</h2>
+
+    <div class="unit-selector">
+      <label for="neviive-unit-toggle">Measurement Unit</label>
+      <select id="neviive-unit-toggle">
+        <option value="inches">Inches (in)</option>
+        <option value="cm">Centimeters (cm)</option>
+      </select>
+    </div>
+
+    <!-- INCHES TABLE -->
+    <div id="neviive-inches-table" class="size-table active">
+      <table>
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>Bust (in)</th>
+            <th>Waist (in)</th>
+            <th>Hip (in)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>S</td><td>34–36</td><td>26–28</td><td>36–38</td></tr>
+          <tr><td>M</td><td>36–38</td><td>28–30</td><td>38–40</td></tr>
+          <tr><td>L</td><td>38–40</td><td>30–32</td><td>40–42</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- CM TABLE -->
+    <div id="neviive-cm-table" class="size-table">
+      <table>
+        <thead>
+          <tr>
+            <th>Size</th>
+            <th>Bust (cm)</th>
+            <th>Waist (cm)</th>
+            <th>Hip (cm)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>S</td><td>86–91</td><td>66–71</td><td>91–97</td></tr>
+          <tr><td>M</td><td>91–97</td><td>71–76</td><td>97–102</td></tr>
+          <tr><td>L</td><td>97–102</td><td>76–81</td><td>102–107</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const toggle = document.getElementById("neviive-unit-toggle");
+  const inchesTable = document.getElementById("neviive-inches-table");
+  const cmTable = document.getElementById("neviive-cm-table");
+
+  toggle.addEventListener("change", function () {
+    if (this.value === "cm") {
+      inchesTable.classList.remove("active");
+      cmTable.classList.add("active");
+    } else {
+      cmTable.classList.remove("active");
+      inchesTable.classList.add("active");
+    }
+  });
+});
+</script>
